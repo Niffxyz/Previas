@@ -90,17 +90,17 @@ function renderClientPage(template, data) {
   }
 
   const msgBase = `Olá! Vim pelo site da ${data.nome} e gostaria de agendar um horário.`;
-  const ctaPrimaryUrl = hasWa ? buildWaUrl(waDigits, msgBase) : buildIgUrl(igHandle);
-  const ctaPrimaryLabel = hasWa ? "Agendar pelo WhatsApp" : "Agendar pelo Instagram";
-  const ctaShortLabel = hasWa ? "WhatsApp" : "Instagram";
-  const ctaPrimaryIcon = hasWa ? ICON_WHATSAPP : ICON_INSTAGRAM;
-  const canalPrincipalLabel = hasWa ? "WhatsApp" : "Instagram";
+  const ctaPrimaryUrl = hasWa ? buildWaUrl(waDigits, msgBase) : "#localizacao";
+  const ctaPrimaryLabel = "Agendar pelo WhatsApp";
+  const ctaShortLabel = "WhatsApp";
+  const ctaPrimaryIcon = ICON_WHATSAPP;
+  const canalPrincipalLabel = "WhatsApp";
   const contatoResumo = hasWa
     ? data.telefoneExibicao || waDigits
     : `@${igHandle}`;
 
   let ctaSecondaryHtml = "";
-  if (hasWa && hasIg) {
+  if (hasIg) {
     ctaSecondaryHtml =
       `<a class="btn btn-secondary btn-block" href="${escapeHtml(buildIgUrl(igHandle))}" target="_blank" rel="noopener noreferrer">` +
       ICON_INSTAGRAM +
@@ -110,12 +110,12 @@ function renderClientPage(template, data) {
 
   const bookingCopy = hasWa
     ? "Envie uma mensagem direta no WhatsApp para consultar horários disponíveis hoje ou agendar para a semana."
-    : `Envie um Direct no Instagram @${igHandle} para consultar horários disponíveis hoje ou agendar para a semana.`;
+    : "Consulte os horários disponíveis e fale diretamente com a equipe pelos canais abaixo.";
 
   const servicosHtml = (Array.isArray(data.servicos) ? data.servicos : [])
     .map((s) => {
       const svcMsg = `Olá! Vim pelo site da ${data.nome} e gostaria de agendar: ${s.nome}.`;
-      const svcUrl = hasWa ? buildWaUrl(waDigits, svcMsg) : buildIgUrl(igHandle);
+      const svcUrl = hasWa ? buildWaUrl(waDigits, svcMsg) : "#localizacao";
       return (
         `<li class="service-row">` +
         `<div class="service-main">` +
@@ -464,7 +464,7 @@ function renderLocalPanelPage(sites) {
 
     <div class="base-url-bar">
       <label for="baseUrlInput">URL base da Vercel</label>
-      <input type="url" id="baseUrlInput" placeholder="https://previas.vercel.app" />
+      <input type="url" id="baseUrlInput" placeholder="https://previas-ashy.vercel.app" />
       <span class="base-url-hint">Este arquivo fica apenas no seu computador (fora do Git). Cole o link do projeto na Vercel para copiar os endereços prontos.</span>
     </div>
 
@@ -490,9 +490,9 @@ function renderLocalPanelPage(sites) {
       var STORAGE_KEY = "previas_barbearia_base_url";
       var input = document.getElementById("baseUrlInput");
       try {
-        input.value = localStorage.getItem(STORAGE_KEY) || "https://previas.vercel.app";
+        input.value = localStorage.getItem(STORAGE_KEY) || "https://previas-ashy.vercel.app";
       } catch (e) {
-        input.value = "https://previas.vercel.app";
+        input.value = "https://previas-ashy.vercel.app";
       }
 
       input.addEventListener("input", function () {
@@ -527,7 +527,7 @@ function renderLocalPanelPage(sites) {
         var defaultLabel = btn.textContent;
         var timer = null;
         btn.addEventListener("click", function () {
-          var base = (input.value || "https://previas.vercel.app").trim().replace(/\\/+$/, "");
+          var base = (input.value || "https://previas-ashy.vercel.app").trim().replace(/\\/+$/, "");
           var slug = btn.getAttribute("data-slug");
           var fullUrl = base + "/" + slug;
           copyText(fullUrl, function () {

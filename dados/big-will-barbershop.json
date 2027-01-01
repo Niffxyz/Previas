@@ -4,17 +4,16 @@
   "nome": "Big Will Barbershop",
   "monograma": "BW",
   "headline": "Estilo, degradê e barba na Rua das Primaveras",
-  "subtitulo": "Cuidados visuais masculinos no Jardim Primavera, em Sinop - MT. Confira os trabalhos e agende pelo Instagram.",
+  "subtitulo": "Cuidados visuais masculinos no Jardim Primavera, em Sinop - MT. Agende seu horário direto pelo WhatsApp.",
   "cidade": "Sinop",
   "uf": "MT",
   "bairro": "Jardim Primavera",
   "endereco": "Rua das Primaveras, 4823",
-  "whatsapp": "",
-  "telefoneExibicao": "",
+  "whatsapp": "5566996684330",
+  "telefoneExibicao": "(66) 99668-4330",
   "instagram": "@bigwillbarbershop",
   "horarios": [
-    { "dia": "Segunda a Sexta", "hora": "09:00 às 19:30" },
-    { "dia": "Sábado", "hora": "08:30 às 18:00" },
+    { "dia": "Segunda a Sábado", "hora": "08:30 às 19:30" },
     { "dia": "Domingo", "hora": "Fechado" }
   ],
   "servicos": [
@@ -25,7 +24,7 @@
   ],
   "diferenciais": [
     { "titulo": "Identidade moderna", "texto": "Cortes atualizados e cuidado visual pensado para o dia a dia." },
-    { "titulo": "Atendimento com hora marcada", "texto": "Envie um Direct no Instagram para ver horários livres." },
+    { "titulo": "Atendimento com hora marcada", "texto": "Agende direto pelo WhatsApp para ver horários disponíveis." },
     { "titulo": "No Jardim Primavera", "texto": "Endereço prático na Rua das Primaveras em Sinop - MT." }
   ]
 }

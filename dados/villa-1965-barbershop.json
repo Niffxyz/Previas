@@ -4,13 +4,13 @@
   "nome": "Villa 1965 Barbershop",
   "monograma": "V6",
   "headline": "Barbershop e moda masculina no Jardim Maringá",
-  "subtitulo": "Estilo completo em um só endereço na Av. das Embaúbas, em Sinop - MT. Agende pelo Instagram @villastoremansinop.",
+  "subtitulo": "Estilo completo em um só endereço na Av. das Embaúbas, em Sinop - MT. Agende seu horário direto pelo WhatsApp.",
   "cidade": "Sinop",
   "uf": "MT",
   "bairro": "Jardim Maringá",
   "endereco": "Av. das Embaúbas, 2705",
-  "whatsapp": "",
-  "telefoneExibicao": "",
+  "whatsapp": "5566996798023",
+  "telefoneExibicao": "(66) 99679-8023",
   "instagram": "@villastoremansinop",
   "horarios": [
     { "dia": "Segunda a Sexta", "hora": "09:00 às 19:00" },
@@ -26,6 +26,6 @@
   "diferenciais": [
     { "titulo": "Barbearia + StoreMan", "texto": "Cuidado com o visual e loja multimarca masculina no mesmo lugar." },
     { "titulo": "Experiência diferenciada", "texto": "Ambiente pensado para quem valoriza estilo em cada detalhe." },
-    { "titulo": "Jardim Maringá", "texto": "Na Av. das Embaúbas, 2705, com atendimento direto pelo Instagram." }
+    { "titulo": "Jardim Maringá", "texto": "Na Av. das Embaúbas, 2705, com agendamento rápido pelo WhatsApp." }
   ]
 }
