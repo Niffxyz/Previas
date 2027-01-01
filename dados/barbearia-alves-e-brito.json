@@ -1,0 +1,31 @@
+{
+  "slug": "barbearia-alves-e-brito",
+  "tema": "classico",
+  "nome": "Barbearia Alves e Brito",
+  "monograma": "AB",
+  "headline": "Cortes masculinos e infantis no Jardim Jacarandás",
+  "subtitulo": "Tradição, cuidado e atendimento para toda a família na Av. das Jacarandás, em Sinop - MT. Marque pelo WhatsApp.",
+  "cidade": "Sinop",
+  "uf": "MT",
+  "bairro": "Jardim Jacarandás",
+  "endereco": "Av. das Jacarandás, 1353",
+  "whatsapp": "5566999515032",
+  "telefoneExibicao": "(66) 99951-5032",
+  "instagram": "",
+  "horarios": [
+    { "dia": "Segunda a Sexta", "hora": "08:30 às 19:00" },
+    { "dia": "Sábado", "hora": "08:00 às 18:00" },
+    { "dia": "Domingo", "hora": "Fechado" }
+  ],
+  "servicos": [
+    { "nome": "Corte Masculino", "descricao": "Corte social, degradê ou tesoura com acabamento limpo.", "duracao": "40 min", "preco": "Sob consulta" },
+    { "nome": "Corte Infantil", "descricao": "Atendimento calmo e cuidadoso para crianças.", "duracao": "30 min", "preco": "Sob consulta" },
+    { "nome": "Barba Completa", "descricao": "Aparar e alinhar na navalha com toalha quente.", "duracao": "30 min", "preco": "Sob consulta" },
+    { "nome": "Combo Corte + Barba", "descricao": "Corte masculino e barba completa no mesmo horário.", "duracao": "60 min", "preco": "Sob consulta" }
+  ],
+  "diferenciais": [
+    { "titulo": "Masculino e infantil", "texto": "Espaço preparado para atender pais e filhos com praticidade." },
+    { "titulo": "Acabamento cuidadoso", "texto": "Navalha alinhada e atenção ao corte do início ao fim." },
+    { "titulo": "Perto de você", "texto": "Localizada na Av. das Jacarandás, com fácil acesso no bairro." }
+  ]
+}

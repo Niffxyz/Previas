@@ -1,0 +1,31 @@
+{
+  "slug": "allure-barber-shop",
+  "tema": "editorial",
+  "nome": "Allure Barber Shop",
+  "monograma": "AL",
+  "headline": "Corte, barba e estética masculina no Centro de Sinop",
+  "subtitulo": "Ambiente planejado na Rua das Avencas para quem busca visual alinhado e cuidados masculinos em um só lugar.",
+  "cidade": "Sinop",
+  "uf": "MT",
+  "bairro": "Centro",
+  "endereco": "Rua das Avencas, 1820, Sala 03",
+  "whatsapp": "5566981400000",
+  "telefoneExibicao": "(66) 98140-0000",
+  "instagram": "",
+  "horarios": [
+    { "dia": "Segunda a Sexta", "hora": "08:30 às 19:30" },
+    { "dia": "Sábado", "hora": "08:00 às 18:00" },
+    { "dia": "Domingo", "hora": "Fechado" }
+  ],
+  "servicos": [
+    { "nome": "Corte Masculino", "descricao": "Técnicas de tesoura e máquina com acabamento preciso.", "duracao": "40 min", "preco": "Sob consulta" },
+    { "nome": "Barba & Acabamento", "descricao": "Modelagem na navalha e hidratação para a pele.", "duracao": "30 min", "preco": "Sob consulta" },
+    { "nome": "Estética Masculina", "descricao": "Cuidados faciais e serviços complementares de visual.", "duracao": "40 min", "preco": "Sob consulta" },
+    { "nome": "Combo Corte + Barba", "descricao": "Experiência completa de barbearia com hora marcada.", "duracao": "60 min", "preco": "Sob consulta" }
+  ],
+  "diferenciais": [
+    { "titulo": "Localização central", "texto": "Na Rua das Avencas, Sala 03, fácil de encaixar na sua rotina." },
+    { "titulo": "Estética masculina", "texto": "Além de cabelo e barba, opções voltadas ao cuidado pessoal completo." },
+    { "titulo": "Atendimento com hora marcada", "texto": "Agendamento direto pelo WhatsApp sem espera desnecessária." }
+  ]
+}

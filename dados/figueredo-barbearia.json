@@ -1,0 +1,31 @@
+{
+  "slug": "figueredo-barbearia",
+  "tema": "classico",
+  "nome": "Figueredo Barbearia",
+  "monograma": "FB",
+  "headline": "Tradição e conforto no Centro de Sinop",
+  "subtitulo": "Corte, barba e área de espera com TV na Av. das Sibipirunas (em frente ao Posto Capital). Fale pelo Instagram.",
+  "cidade": "Sinop",
+  "uf": "MT",
+  "bairro": "Centro",
+  "endereco": "Av. das Sibipirunas (em frente ao Posto Capital)",
+  "whatsapp": "",
+  "telefoneExibicao": "",
+  "instagram": "@Figueredobarbearia",
+  "horarios": [
+    { "dia": "Segunda a Sexta", "hora": "08:30 às 19:30" },
+    { "dia": "Sábado", "hora": "08:00 às 18:00" },
+    { "dia": "Domingo", "hora": "Fechado" }
+  ],
+  "servicos": [
+    { "nome": "Corte Masculino", "descricao": "Corte tradicional ou moderno com acabamento na navalha.", "duracao": "40 min", "preco": "Sob consulta" },
+    { "nome": "Barba Tradicional", "descricao": "Navalha alinhada, toalha quente e cuidado com a pele.", "duracao": "30 min", "preco": "Sob consulta" },
+    { "nome": "Combo Corte + Barba", "descricao": "Serviço completo para sair pronto em um só horário.", "duracao": "60 min", "preco": "Sob consulta" },
+    { "nome": "Tratamento Capilar", "descricao": "Hidratação e cuidado especial para manter os fios saudáveis.", "duracao": "30 min", "preco": "Sob consulta" }
+  ],
+  "diferenciais": [
+    { "titulo": "Ambiente confortável", "texto": "Espaço com área de espera, TV e estrutura pensada para você relaxar." },
+    { "titulo": "Ponto de fácil referência", "texto": "Na Av. das Sibipirunas, em frente ao Posto Capital, no Centro." },
+    { "titulo": "Cuidado completo", "texto": "Corte tradicional, barba na navalha e opções de tratamento capilar." }
+  ]
+}

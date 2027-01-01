@@ -1,0 +1,31 @@
+{
+  "slug": "barbearia-schneider",
+  "tema": "classico",
+  "nome": "Barbearia Schneider",
+  "monograma": "BS",
+  "headline": "Barbearia tradicional no Jardim das Palmeiras",
+  "subtitulo": "Corte masculino e barba com acabamento clássico na Av. dos Ingás, em Sinop - MT. Confirme seu horário no WhatsApp.",
+  "cidade": "Sinop",
+  "uf": "MT",
+  "bairro": "Jardim das Palmeiras",
+  "endereco": "Av. dos Ingás, 4376",
+  "whatsapp": "5566999540455",
+  "telefoneExibicao": "(66) 99954-0455",
+  "instagram": "",
+  "horarios": [
+    { "dia": "Segunda a Sexta", "hora": "08:30 às 19:30" },
+    { "dia": "Sábado", "hora": "08:00 às 18:00" },
+    { "dia": "Domingo", "hora": "Fechado" }
+  ],
+  "servicos": [
+    { "nome": "Corte Masculino", "descricao": "Social, degradê ou tesoura conforme sua preferência.", "duracao": "40 min", "preco": "Sob consulta" },
+    { "nome": "Barba na Navalha", "descricao": "Alinhamento clássico com toalha quente e pós-barba.", "duracao": "30 min", "preco": "Sob consulta" },
+    { "nome": "Combo Corte + Barba", "descricao": "Pacote prático para manter corte e barba sempre em dia.", "duracao": "60 min", "preco": "Sob consulta" },
+    { "nome": "Pezinho & Sobrancelha", "descricao": "Manutenção rápida entre um corte e outro.", "duracao": "15 min", "preco": "Sob consulta" }
+  ],
+  "diferenciais": [
+    { "titulo": "Atendimento direto", "texto": "Fale direto pelo WhatsApp para conferir os horários do dia." },
+    { "titulo": "Precisão na navalha", "texto": "Cuidado clássico nos detalhes do corte e da barba." },
+    { "titulo": "Endereço de fácil acesso", "texto": "Na Av. dos Ingás, atendendo todo o Jardim das Palmeiras e região." }
+  ]
+}

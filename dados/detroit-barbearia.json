@@ -1,0 +1,31 @@
+{
+  "slug": "detroit-barbearia",
+  "tema": "classico",
+  "nome": "Detroit Barbearia",
+  "monograma": "DB",
+  "headline": "Corte preciso e barba bem feita no Setor Comercial",
+  "subtitulo": "Atendimento com hora marcada na Av. das Figueiras, em Sinop - MT. Agende seu horário direto pelo WhatsApp.",
+  "cidade": "Sinop",
+  "uf": "MT",
+  "bairro": "Setor Comercial",
+  "endereco": "Av. das Figueiras, 100 (Anexo ao Posto Coqueiros)",
+  "whatsapp": "5566997213807",
+  "telefoneExibicao": "(66) 99721-3807",
+  "instagram": "",
+  "horarios": [
+    { "dia": "Segunda a Sexta", "hora": "08:30 às 19:30" },
+    { "dia": "Sábado", "hora": "08:00 às 18:00" },
+    { "dia": "Domingo", "hora": "Fechado" }
+  ],
+  "servicos": [
+    { "nome": "Corte Masculino", "descricao": "Social, degradê ou tesoura com acabamento na navalha.", "duracao": "40 min", "preco": "Sob consulta" },
+    { "nome": "Barba Completa", "descricao": "Modelagem na navalha, toalha quente e pós-barba.", "duracao": "30 min", "preco": "Sob consulta" },
+    { "nome": "Combo Corte + Barba", "descricao": "Cuidado completo em um único agendamento.", "duracao": "60 min", "preco": "Sob consulta" },
+    { "nome": "Sobrancelha & Acabamento", "descricao": "Alinhamento discreto e pezinho na navalha.", "duracao": "15 min", "preco": "Sob consulta" }
+  ],
+  "diferenciais": [
+    { "titulo": "Horário marcado", "texto": "Agendamento rápido para você não perder tempo na fila." },
+    { "titulo": "Acabamento de detalhe", "texto": "Degradê limpo, tesoura e navalha com atenção ao seu estilo." },
+    { "titulo": "Fácil acesso em Sinop", "texto": "Localização prática no Setor Comercial, anexo ao Posto Coqueiros." }
+  ]
+}

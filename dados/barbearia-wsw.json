@@ -1,0 +1,31 @@
+{
+  "slug": "barbearia-wsw",
+  "tema": "editorial",
+  "nome": "Barbearia WSW",
+  "monograma": "WS",
+  "headline": "Corte e cuidado masculino no Setor Residencial Norte",
+  "subtitulo": "Experiência integrada com o Salão WSW na Av. das Sibipirunas, em Sinop - MT. Consulte horários pelo Instagram.",
+  "cidade": "Sinop",
+  "uf": "MT",
+  "bairro": "Setor Residencial Norte",
+  "endereco": "Av. das Sibipirunas, 4248",
+  "whatsapp": "",
+  "telefoneExibicao": "",
+  "instagram": "@salao_wsw",
+  "horarios": [
+    { "dia": "Segunda a Sexta", "hora": "08:30 às 19:00" },
+    { "dia": "Sábado", "hora": "08:00 às 18:00" },
+    { "dia": "Domingo", "hora": "Fechado" }
+  ],
+  "servicos": [
+    { "nome": "Corte Masculino", "descricao": "Tesoura, máquina e acabamento alinhado ao seu estilo.", "duracao": "40 min", "preco": "Sob consulta" },
+    { "nome": "Barba Completa", "descricao": "Modelagem e acabamento na navalha com finalização.", "duracao": "30 min", "preco": "Sob consulta" },
+    { "nome": "Combo Corte + Barba", "descricao": "Cuidado completo de visual em uma única sessão.", "duracao": "60 min", "preco": "Sob consulta" },
+    { "nome": "Acabamento & Sobrancelha", "descricao": "Ajuste rápido para manter o visual limpo entre cortes.", "duracao": "15 min", "preco": "Sob consulta" }
+  ],
+  "diferenciais": [
+    { "titulo": "Estrutura consolidada", "texto": "Espaço integrado ao Salão WSW, referência em atendimento na região." },
+    { "titulo": "Localização estratégica", "texto": "Na Av. das Sibipirunas, Setor Residencial Norte, em Sinop." },
+    { "titulo": "Contato ágil", "texto": "Acompanhe os horários e novidades diretamente pelo Instagram." }
+  ]
+}

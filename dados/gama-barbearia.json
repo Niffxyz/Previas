@@ -1,0 +1,31 @@
+{
+  "slug": "gama-barbearia",
+  "tema": "urbano",
+  "nome": "Gama Barbearia",
+  "monograma": "GB",
+  "headline": "Corte, barba e cuidado completo no Jardim das Palmeiras",
+  "subtitulo": "Atendimento masculino e infantil na Rua das Perobas, em Sinop - MT. Agende pelo WhatsApp ou acompanhe no Instagram.",
+  "cidade": "Sinop",
+  "uf": "MT",
+  "bairro": "Jardim das Palmeiras",
+  "endereco": "Rua das Perobas, 442",
+  "whatsapp": "5566999233436",
+  "telefoneExibicao": "(66) 99923-3436",
+  "instagram": "@gamabarbearia",
+  "horarios": [
+    { "dia": "Segunda a Sexta", "hora": "08:30 às 19:30" },
+    { "dia": "Sábado", "hora": "08:00 às 18:00" },
+    { "dia": "Domingo", "hora": "Fechado" }
+  ],
+  "servicos": [
+    { "nome": "Corte Masculino & Infantil", "descricao": "Degradê, social e tesoura para adultos e crianças.", "duracao": "40 min", "preco": "Sob consulta" },
+    { "nome": "Barba Completa", "descricao": "Modelagem na navalha com acabamento profissional.", "duracao": "30 min", "preco": "Sob consulta" },
+    { "nome": "Sobrancelha & Coloração", "descricao": "Alinhamento de sobrancelha e opções de tonalização.", "duracao": "25 min", "preco": "Sob consulta" },
+    { "nome": "Limpeza de Pele", "descricao": "Cuidado facial para renovar a aparência junto do corte.", "duracao": "30 min", "preco": "Sob consulta" }
+  ],
+  "diferenciais": [
+    { "titulo": "Menu completo", "texto": "Corte, barba, sobrancelha, coloração e limpeza de pele em um só lugar." },
+    { "titulo": "Adulto e infantil", "texto": "Atendimento prático para você e sua família no mesmo endereço." },
+    { "titulo": "Agendamento simples", "texto": "Reserve rápido pelo WhatsApp ou confira novidades no Instagram." }
+  ]
+}

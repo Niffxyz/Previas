@@ -1,0 +1,31 @@
+{
+  "slug": "stark-barbearia",
+  "tema": "urbano",
+  "nome": "Stark Barbearia",
+  "monograma": "SB",
+  "headline": "Visagismo e cuidados masculinos em Sinop",
+  "subtitulo": "Cortes tradicionais e modernos com foco em imagem masculina na Rua das Andirobas, Setor Comercial. Reserve pelo WhatsApp.",
+  "cidade": "Sinop",
+  "uf": "MT",
+  "bairro": "Setor Comercial",
+  "endereco": "Rua das Andirobas, 240",
+  "whatsapp": "5566999952874",
+  "telefoneExibicao": "(66) 99995-2874",
+  "instagram": "",
+  "horarios": [
+    { "dia": "Segunda a Sexta", "hora": "08:30 às 19:30" },
+    { "dia": "Sábado", "hora": "08:00 às 18:00" },
+    { "dia": "Domingo", "hora": "Fechado" }
+  ],
+  "servicos": [
+    { "nome": "Corte com Visagismo", "descricao": "Corte alinhado ao formato do rosto e rotina do cliente.", "duracao": "45 min", "preco": "Sob consulta" },
+    { "nome": "Barba Estilizada", "descricao": "Desenho na navalha com toalha quente e hidratação.", "duracao": "30 min", "preco": "Sob consulta" },
+    { "nome": "Combo Corte + Barba", "descricao": "Atendimento completo de corte e barba em sequência.", "duracao": "65 min", "preco": "Sob consulta" },
+    { "nome": "Tratamento Capilar & Pele", "descricao": "Cuidados masculinos voltados para limpeza de pele e cabelo.", "duracao": "35 min", "preco": "Sob consulta" }
+  ],
+  "diferenciais": [
+    { "titulo": "Foco em visagismo", "texto": "Orientação para escolher o corte e a barba que mais valorizam seu estilo." },
+    { "titulo": "Cuidados completos", "texto": "Além de corte e barba, opções de tratamento capilar e limpeza de pele." },
+    { "titulo": "Atendimento organizado", "texto": "Agendamento direto pelo WhatsApp no Setor Comercial de Sinop." }
+  ]
+}
